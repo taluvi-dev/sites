@@ -75,8 +75,10 @@ whose messages reach us by email.
   the site, or in the manager. That makes a draft with an address of its
   own; putting it online is a separate step.
 - It says only what a person can use today. What is not there yet is
-  named as not there yet. When something opens or closes, the page is
-  changed with it.
+  named as not there yet, and where Taluvi Sites is going (a web of
+  personal avatars and places to walk into, on Qubepods) stands under a
+  heading of its own, apart from what is open. When something opens or
+  closes, the page is changed with it.
 - Its two blocks of free markup (the row of versions, the command) bring
   their own few lines of style and use the theme's colours, so the page
   follows a change of theme like any other.

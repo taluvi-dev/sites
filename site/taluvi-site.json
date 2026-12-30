@@ -69,6 +69,12 @@
 					"words": "A site belongs to an organisation. Its people invite the person the site is for, and that person can invite someone to help. Either can be taken off again at once.\n\nThe person a site is for puts it online themselves. Nobody has to approve a version first.\n\nEvery site has a name under taluvi.me, and under the organisation's own domain where that is set up with us."
 				},
 				{
+					"id": "going",
+					"part": "about",
+					"heading": "Where this is going",
+					"words": "We build Taluvi Sites for a web in which a person has an avatar of their own, and a site can be a place to walk into as well as pages to read: a room, a venue, a world, with sound that comes from where things are. The picture at the top shows one.\n\nToday a site is pages. Places, avatars and sites that run code of their own come later, on [Qubepods](https://qubepods.com), our own cloud."
+				},
+				{
 					"id": "open",
 					"part": "about",
 					"heading": "Open today",
