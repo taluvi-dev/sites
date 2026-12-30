@@ -79,7 +79,9 @@ whose messages reach us by email.
   Its capabilities are the banner's six (game audio, video, 3D, presence,
   chat, geo) and members, made with Plux, our video player, Quine, Taluvi
   Media, cmotion and Plinken.
-  That stands under "Build on Qubepods". Who can use Taluvi Sites today,
+  That stands under "Build on Qubepods". Under it, "Try what it is built
+  on" shows live examples: a video from Taluvi Media, the Plux sounds, and
+  the chess game and the robot arm at qubepods.com. Who can use Taluvi Sites today,
   and what is not there yet, stands under "Open today" and is changed
   when something opens or closes.
 - Its two blocks of free markup (the row of versions, the command) bring
