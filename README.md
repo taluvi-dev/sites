@@ -2,7 +2,7 @@
 
 The public part of Taluvi Sites, which hosts websites for artists, labels
 and participants. This repository holds the **templates** a site can be
-begun from.
+begun from, and the product's own page.
 
 The service that keeps and serves the sites is not in this repository. A
 person meets it in the manager at <https://sites.taluvi.com>, a developer
@@ -58,6 +58,28 @@ The service does not follow this repository by itself. It names one
 commit here and the hash of every file it takes from it, and is given a
 changed template when that pin is moved, after the change was looked at.
 Raise `version` in a template when you change it.
+
+## The product's own page
+
+`site/taluvi-site.json` is the page that says what Taluvi Sites is. It is
+a site of Taluvi Sites itself, made the way a customer's is: a document of
+pages and parts with a theme, from which the service writes the pages. Two
+pages, the product's and one for developers and assistants, and a form
+whose messages reach us by email.
+
+- It is handed in like any site's document: by an assistant connected to
+  the site, or in the manager. That makes a draft with an address of its
+  own; putting it online is a separate step.
+- It says only what a person can use today. What is not there yet is
+  named as not there yet. When something opens or closes, the page is
+  changed with it.
+- Its two blocks of free markup (the row of versions, the command) bring
+  their own few lines of style and use the theme's colours, so the page
+  follows a change of theme like any other.
+- No customer's name, id or address goes into it.
+
+It is to answer at <https://sites.taluvi.com>, in front of the manager.
+That is not set up yet.
 
 ## Licence
 

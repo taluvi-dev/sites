@@ -1,0 +1,161 @@
+{
+	"document": 1,
+	"site": {
+		"title": "Taluvi Sites",
+		"language": "en",
+		"dock": "none"
+	},
+	"theme": {
+		"base": "paper",
+		"accent": "#1a7848",
+		"font": "grotesk"
+	},
+	"variables": {
+		"letter": {
+			"adapter": "form",
+			"fields": {
+				"name": "text:80",
+				"email": "email",
+				"label": "text:120",
+				"words": "long:2000"
+			}
+		}
+	},
+	"pages": [
+		{
+			"id": "home",
+			"path": "/",
+			"title": "Home",
+			"parts": [
+				{
+					"id": "top",
+					"part": "hero",
+					"title": "A website for every artist on your label",
+					"tagline": "Taluvi Sites keeps each artist's site, gives it an address of its own, and lets the artist look after it."
+				},
+				{
+					"id": "ask",
+					"part": "button",
+					"label": "Write to us about your label",
+					"href": "#write"
+				},
+				{
+					"id": "versions",
+					"part": "html",
+					"html": "<style>\n.ts-versions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }\n.ts-versions li { display: flex; flex-direction: column; justify-content: space-between; min-height: 6.5rem; padding: 0.75rem 0.75rem 0.625rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--raised); }\n.ts-versions b { font-size: 1.75rem; line-height: 1; }\n.ts-versions span { font-size: 0.875rem; color: var(--quiet); }\n.ts-versions .ts-online { background: var(--accent); border-color: var(--accent); color: var(--ground); }\n.ts-versions .ts-online span { color: inherit; }\n.ts-versions .ts-draft { background: none; border-style: dashed; border-color: var(--ink); }\n</style>\n<h2>Nothing goes online by accident</h2>\n<ol class=\"ts-versions\" aria-label=\"The versions of a site\">\n<li><b>1</b><span>kept</span></li>\n<li><b>2</b><span>kept</span></li>\n<li class=\"ts-online\"><b>3</b><span>online</span></li>\n<li class=\"ts-draft\"><b>4</b><span>draft</span></li>\n</ol>\n<p>Every change to a site is a new version, and a new version is a draft first. A draft has an address of its own that nobody can guess, to look at and to show to someone. Putting it online is a separate step. Every earlier version is kept, and going back to one is the same step.</p>"
+				},
+				{
+					"id": "ways",
+					"part": "about",
+					"heading": "Three ways to make a site",
+					"words": "- **Begin from a template.** Answer a few questions in the manager, such as what the act is called, which titles to play and which look to take, and a first draft is there. There are templates for a musician, a writer and a movie, and a label can keep its own.\n- **Ask your assistant.** Connect Claude or ChatGPT to a site. It asks the questions, writes the pages and hands in a draft. It puts nothing online unless you said it may.\n- **Bring a site you have.** A folder or a .zip of finished pages goes in through the manager, or from a developer's own tools with one command."
+				},
+				{
+					"id": "holds",
+					"part": "about",
+					"heading": "What a site can do",
+					"words": "- **Play the music.** Titles from the label's catalog at Taluvi Media, with one player that keeps playing while the pages change. A release that comes out later can appear by itself.\n- **Show a station on air, a video, or a 3D object to turn.**\n- **Keep the next dates**, which the artist fills in without touching the pages.\n- **Take a message.** What a visitor writes into a form reaches the artist by email, and never an address a page names.\n- **Keep a guestbook.** What a visitor adds shows once the artist has looked at it."
+				},
+				{
+					"id": "people",
+					"part": "about",
+					"heading": "Who looks after it",
+					"words": "A site belongs to the label. The label invites the artist the site is for, and the artist can invite someone to help. Either can be taken off again at once.\n\nThe artist puts their own site online. Nobody at the label has to approve a version first.\n\nEvery site has a name under taluvi.me, and under the label's own domain where that is set up with us."
+				},
+				{
+					"id": "open",
+					"part": "about",
+					"heading": "Open today",
+					"words": "Taluvi Sites is open to labels that are customers of [Taluvi Media](https://taluvi.media), and to the artists they invite. If you were invited, [open the manager](https://sites.taluvi.com) and sign in with the address the invitation went to.\n\nNot there yet: an artist's own domain, and bringing over a site from another service."
+				},
+				{
+					"id": "write",
+					"part": "about",
+					"heading": "Write to us",
+					"words": "If you run a label and want sites for your artists, tell us about it. It reaches us by email."
+				},
+				{
+					"id": "write-form",
+					"part": "form",
+					"variable": "letter",
+					"labels": {
+						"name": "Your name",
+						"email": "Your email address",
+						"label": "Your label",
+						"words": "What you have in mind"
+					},
+					"submit": "Send",
+					"sent": "Thank you. It has reached us."
+				},
+				{
+					"id": "more",
+					"part": "links",
+					"items": [
+						{
+							"label": "For developers and assistants",
+							"href": "/developers"
+						},
+						{
+							"label": "The templates, in the open",
+							"href": "https://github.com/taluvi-dev/sites"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "developers",
+			"path": "/developers",
+			"title": "Developers",
+			"parts": [
+				{
+					"id": "dev-top",
+					"part": "hero",
+					"title": "A site is a folder of files",
+					"tagline": "Hand it in with one command, or let an assistant do it. Either way it is a draft until someone puts it online."
+				},
+				{
+					"id": "command",
+					"part": "html",
+					"html": "<style>\n.ts-command { margin: 0 0 1rem; padding: 1rem 1.125rem; overflow-x: auto; border-radius: 0.5rem; background: var(--ink); color: var(--ground); font: 0.9375rem/1.6 ui-monospace, \"SF Mono\", Menlo, Consolas, monospace; }\n</style>\n<h2>One command</h2>\n<pre class=\"ts-command\"><code>export TALUVI_SITE_KEY=tsk_…\nnpx @taluvi/cli site deploy dist</code></pre>\n<p>That hands in the folder <code>dist</code> as a draft and answers with the address to look at it. Only what changed since the last version is sent. With <code>--publish</code> the version also goes online, if the key may do that. With <code>--json</code> the answer is one line a program can read.</p>"
+				},
+				{
+					"id": "keys",
+					"part": "about",
+					"heading": "Keys",
+					"words": "Whoever runs a site makes a key in [the manager](https://sites.taluvi.com), on the site, under Developer. A key names one site and is shown once. Whoever made it chose whether it may put versions online or only hand in drafts, and can take it back at any time.\n\nKeep the key out of your repository: an environment variable on your machine, a secret in your pipeline."
+				},
+				{
+					"id": "assistants",
+					"part": "about",
+					"heading": "Assistants",
+					"words": "- **With a terminal** (Claude Code, Cursor, Codex): it runs the command. What it needs to know is at [sites.taluvi.com/llms.txt](https://sites.taluvi.com/llms.txt).\n- **Without one** (Claude or ChatGPT in a browser or on a phone): give it the address sites.taluvi.com/mcp. You sign in, choose a site and say what the app may do. It reads the site, writes pages and hands in a draft."
+				},
+				{
+					"id": "files",
+					"part": "about",
+					"heading": "What a site holds",
+					"words": "Pages, styles, scripts, pictures, fonts, sound, video and PDF, with a page called index.html at the top. Up to 25 MB a file, 5,000 files and 300 MB a version. Other files are left out and named."
+				},
+				{
+					"id": "dev-links",
+					"part": "links",
+					"items": [
+						{
+							"label": "@taluvi/cli on npm",
+							"href": "https://www.npmjs.com/package/@taluvi/cli"
+						},
+						{
+							"label": "What a program needs to know (llms.txt)",
+							"href": "https://sites.taluvi.com/llms.txt"
+						},
+						{
+							"label": "The templates, in the open",
+							"href": "https://github.com/taluvi-dev/sites"
+						}
+					]
+				}
+			]
+		}
+	]
+}
