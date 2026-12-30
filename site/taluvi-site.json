@@ -6,8 +6,8 @@
 		"dock": "none"
 	},
 	"theme": {
-		"base": "paper",
-		"accent": "#1a7848",
+		"base": "night",
+		"accent": "#fea399",
 		"font": "grotesk"
 	},
 	"variables": {
@@ -31,7 +31,13 @@
 					"id": "top",
 					"part": "hero",
 					"title": "A website for every artist on your label",
-					"tagline": "Taluvi Sites keeps each artist's site, gives it an address of its own, and lets the artist look after it."
+					"tagline": "Taluvi Sites keeps each artist's site and gives it an address of its own. The artist makes it with an assistant, from a template, or from pages they already have.",
+					"picture": {
+						"src": "banner.webp",
+						"alt": "Taluvi Sites, AI website builder. A concert venue on a hillside, drawn as a wireframe on its left and finished on its right, with a crowd in front of a lit stage.",
+						"width": 1600,
+						"height": 533
+					}
 				},
 				{
 					"id": "ask",
@@ -117,7 +123,7 @@
 				{
 					"id": "command",
 					"part": "html",
-					"html": "<style>\n.ts-command { margin: 0 0 1rem; padding: 1rem 1.125rem; overflow-x: auto; border-radius: 0.5rem; background: var(--ink); color: var(--ground); font: 0.9375rem/1.6 ui-monospace, \"SF Mono\", Menlo, Consolas, monospace; }\n</style>\n<h2>One command</h2>\n<pre class=\"ts-command\"><code>export TALUVI_SITE_KEY=tsk_…\nnpx @taluvi/cli site deploy dist</code></pre>\n<p>That hands in the folder <code>dist</code> as a draft and answers with the address to look at it. Only what changed since the last version is sent. With <code>--publish</code> the version also goes online, if the key may do that. With <code>--json</code> the answer is one line a program can read.</p>"
+					"html": "<style>\n.ts-command { margin: 0 0 1rem; padding: 1rem 1.125rem; overflow-x: auto; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--raised); color: var(--ink); font: 0.9375rem/1.6 ui-monospace, \"SF Mono\", Menlo, Consolas, monospace; }\n</style>\n<h2>One command</h2>\n<pre class=\"ts-command\"><code>export TALUVI_SITE_KEY=tsk_…\nnpx @taluvi/cli site deploy dist</code></pre>\n<p>That hands in the folder <code>dist</code> as a draft and answers with the address to look at it. Only what changed since the last version is sent. With <code>--publish</code> the version also goes online, if the key may do that. With <code>--json</code> the answer is one line a program can read.</p>"
 				},
 				{
 					"id": "keys",

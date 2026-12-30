@@ -77,6 +77,9 @@ whose messages reach us by email.
   their own few lines of style and use the theme's colours, so the page
   follows a change of theme like any other.
 - No customer's name, id or address goes into it.
+- `site/banner.webp` is the picture at its top, a file of the site like
+  any other, handed in beside the document. `art/banner.png` is the
+  picture as it was made, at full size, and is no part of the site.
 
 It is to answer at <https://sites.taluvi.com>, in front of the manager.
 That is not set up yet.
