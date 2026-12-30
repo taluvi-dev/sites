@@ -16,7 +16,7 @@
 			"fields": {
 				"name": "text:80",
 				"email": "email",
-				"label": "text:120",
+				"organisation": "text:120?",
 				"words": "long:2000"
 			}
 		}
@@ -30,8 +30,8 @@
 				{
 					"id": "top",
 					"part": "hero",
-					"title": "A website for every artist on your label",
-					"tagline": "Taluvi Sites keeps each artist's site and gives it an address of its own. The artist makes it with an assistant, from a template, or from pages they already have.",
+					"title": "Build a website with the assistant you already use",
+					"tagline": "Connect Claude or ChatGPT to Taluvi Sites. It asks what the site is for, writes the pages and shows you a draft. Nothing goes online until you say so.",
 					"picture": {
 						"src": "banner.webp",
 						"alt": "Taluvi Sites, AI website builder. A concert venue on a hillside, drawn as a wireframe on its left and finished on its right, with a crowd in front of a lit stage.",
@@ -42,7 +42,7 @@
 				{
 					"id": "ask",
 					"part": "button",
-					"label": "Write to us about your label",
+					"label": "Write to us",
 					"href": "#write"
 				},
 				{
@@ -54,31 +54,31 @@
 					"id": "ways",
 					"part": "about",
 					"heading": "Three ways to make a site",
-					"words": "- **Begin from a template.** Answer a few questions in the manager, such as what the act is called, which titles to play and which look to take, and a first draft is there. There are templates for a musician, a writer and a movie, and a label can keep its own.\n- **Ask your assistant.** Connect Claude or ChatGPT to a site. It asks the questions, writes the pages and hands in a draft. It puts nothing online unless you said it may.\n- **Bring a site you have.** A folder or a .zip of finished pages goes in through the manager, or from a developer's own tools with one command."
+					"words": "- **Ask your assistant.** Connect Claude or ChatGPT to a site. It asks the questions, writes the pages and hands in a draft. It puts nothing online unless you said it may.\n- **Begin from a template.** Answer a few questions in the manager and a first draft is there. The first templates are for a musician, a writer and a movie, and an organisation can keep templates of its own.\n- **Bring a site you have.** A folder or a .zip of finished pages goes in through the manager, or from a developer's own tools with one command."
 				},
 				{
 					"id": "holds",
 					"part": "about",
 					"heading": "What a site can do",
-					"words": "- **Play the music.** Titles from the label's catalog at Taluvi Media, with one player that keeps playing while the pages change. A release that comes out later can appear by itself.\n- **Show a station on air, a video, or a 3D object to turn.**\n- **Keep the next dates**, which the artist fills in without touching the pages.\n- **Take a message.** What a visitor writes into a form reaches the artist by email, and never an address a page names.\n- **Keep a guestbook.** What a visitor adds shows once the artist has looked at it."
+					"words": "- **Take a message.** What a visitor writes into a form reaches the people of the site by email, and never an address a page names.\n- **Keep lists that change**, such as dates or news. Whoever looks after the site fills them in without touching the pages.\n- **Keep a guestbook.** What a visitor adds shows once someone of the site has looked at it.\n- **Show how many visitors are here now**, or a number they can add to.\n- **Play music, a radio station, video and 3D objects** from Taluvi Media, with one player that keeps playing while the pages change."
 				},
 				{
 					"id": "people",
 					"part": "about",
 					"heading": "Who looks after it",
-					"words": "A site belongs to the label. The label invites the artist the site is for, and the artist can invite someone to help. Either can be taken off again at once.\n\nThe artist puts their own site online. Nobody at the label has to approve a version first.\n\nEvery site has a name under taluvi.me, and under the label's own domain where that is set up with us."
+					"words": "A site belongs to an organisation. Its people invite the person the site is for, and that person can invite someone to help. Either can be taken off again at once.\n\nThe person a site is for puts it online themselves. Nobody has to approve a version first.\n\nEvery site has a name under taluvi.me, and under the organisation's own domain where that is set up with us."
 				},
 				{
 					"id": "open",
 					"part": "about",
 					"heading": "Open today",
-					"words": "Taluvi Sites is open to labels that are customers of [Taluvi Media](https://taluvi.media), and to the artists they invite. If you were invited, [open the manager](https://sites.taluvi.com) and sign in with the address the invitation went to.\n\nNot there yet: an artist's own domain, and bringing over a site from another service."
+					"words": "Taluvi Sites is open by invitation: to organisations we have set up, and to the people they invite. If you were invited, [open the manager](https://sites.taluvi.com) and sign in with the address the invitation went to.\n\nNot there yet: signing up by yourself, a domain of your own for one site, and bringing over a site from another service."
 				},
 				{
 					"id": "write",
 					"part": "about",
 					"heading": "Write to us",
-					"words": "If you run a label and want sites for your artists, tell us about it. It reaches us by email."
+					"words": "If you want sites for your organisation, tell us about it. It reaches us by email."
 				},
 				{
 					"id": "write-form",
@@ -87,7 +87,7 @@
 					"labels": {
 						"name": "Your name",
 						"email": "Your email address",
-						"label": "Your label",
+						"organisation": "Your organisation, if you have one",
 						"words": "What you have in mind"
 					},
 					"submit": "Send",

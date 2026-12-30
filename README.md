@@ -1,8 +1,12 @@
 # Taluvi Sites
 
-The public part of Taluvi Sites, which hosts websites for artists, labels
-and participants. This repository holds the **templates** a site can be
-begun from, and the product's own page.
+The public part of Taluvi Sites, a website builder: a site is made with
+an AI assistant, from a template or from finished pages, and Taluvi Sites
+keeps its versions and serves it. This repository holds the **templates**
+a site can be begun from, and the product's own page.
+
+Taluvi Sites is a builder for any kind of site. It is not for one trade:
+the first templates happen to be for a musician, a writer and a movie.
 
 The service that keeps and serves the sites is not in this repository. A
 person meets it in the manager at <https://sites.taluvi.com>, a developer
@@ -76,6 +80,8 @@ whose messages reach us by email.
 - Its two blocks of free markup (the row of versions, the command) bring
   their own few lines of style and use the theme's colours, so the page
   follows a change of theme like any other.
+- It speaks of sites and of whoever a site is for, not of one kind of
+  customer.
 - No customer's name, id or address goes into it.
 - `site/banner.webp` is the picture at its top, a file of the site like
   any other, handed in beside the document. `art/banner.png` is the
