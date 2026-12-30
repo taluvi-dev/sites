@@ -1,0 +1,190 @@
+{
+	"template": 1,
+	"version": 1,
+	"name": "Musician",
+	"about": "An act's own site: its music to listen to, a video, the next dates, a few words about the act and a way to write to it.",
+	"for": ["musician", "band"],
+	"asks": {
+		"act": {
+			"kind": "text",
+			"most": 80,
+			"say": "What is the act called?"
+		},
+		"tagline": {
+			"kind": "text",
+			"most": 120,
+			"optional": true,
+			"say": "One line under the name, if there is one."
+		},
+		"portrait": {
+			"kind": "picture",
+			"optional": true,
+			"say": "A picture of the act, already among the site's files."
+		},
+		"singles": {
+			"kind": "media",
+			"media": "title",
+			"many": true,
+			"say": "Which titles are to be heard on the site?"
+		},
+		"radio": {
+			"kind": "media",
+			"media": "station",
+			"optional": true,
+			"say": "A station of the act or its label, if it has one."
+		},
+		"video": {
+			"kind": "media",
+			"media": "video",
+			"optional": true,
+			"say": "One video to show, if there is one."
+		},
+		"look": {
+			"kind": "look",
+			"say": "Which look: dark, light on paper, or neon?"
+		}
+	},
+	"looks": {
+		"night": {
+			"base": "night",
+			"accent": "#e4572e"
+		},
+		"paper": {
+			"base": "paper",
+			"accent": "#1f5fbf",
+			"font": "serif"
+		},
+		"neon": {
+			"base": "night",
+			"accent": "#39e991",
+			"font": "mono"
+		}
+	},
+	"sample": {
+		"act": "The Band",
+		"tagline": "Loud since 2019",
+		"singles": [
+			{
+				"org": "org_00000000000000000000000000000000",
+				"id": "ttl_11111111111111111111111111111111"
+			},
+			{
+				"org": "org_00000000000000000000000000000000",
+				"id": "ttl_22222222222222222222222222222222"
+			}
+		],
+		"radio": {
+			"slug": "band-radio",
+			"name": "Band Radio"
+		},
+		"video": {
+			"org": "org_00000000000000000000000000000000",
+			"id": "ast_33333333333333333333333333333333"
+		},
+		"look": "night"
+	},
+	"document": {
+		"site": {
+			"title": {
+				"ask": "act"
+			},
+			"language": "en",
+			"dock": "bottom"
+		},
+		"theme": {
+			"ask": "look"
+		},
+		"variables": {
+			"contact": {
+				"adapter": "form",
+				"fields": {
+					"name": "text:80",
+					"email": "email",
+					"words": "long:2000"
+				}
+			},
+			"dates": {
+				"adapter": "table",
+				"label": "Dates",
+				"columns": {
+					"day": "text:20",
+					"town": "text:60",
+					"place": "text:80?"
+				},
+				"visitors": ["list"],
+				"order": "oldest"
+			}
+		},
+		"pages": [
+			{
+				"id": "home",
+				"path": "/",
+				"title": "Home",
+				"parts": [
+					{
+						"id": "top",
+						"part": "hero",
+						"title": {
+							"ask": "act"
+						},
+						"tagline": {
+							"ask": "tagline"
+						},
+						"picture": {
+							"ask": "portrait"
+						}
+					},
+					{
+						"id": "music",
+						"part": "listen",
+						"heading": "Listen",
+						"titles": {
+							"ask": "singles"
+						},
+						"station": {
+							"ask": "radio"
+						}
+					},
+					{
+						"id": "film",
+						"part": "watch",
+						"heading": "Watch",
+						"video": {
+							"ask": "video"
+						},
+						"needs": ["video"]
+					},
+					{
+						"id": "tour",
+						"part": "dates",
+						"heading": "Dates",
+						"variable": "dates",
+						"empty": "No dates announced yet."
+					},
+					{
+						"id": "story",
+						"part": "about",
+						"heading": "About",
+						"words": {
+							"write": "Three or four sentences about the act, in its own voice: where it is from, what it sounds like, what is new."
+						}
+					}
+				]
+			},
+			{
+				"id": "contact",
+				"path": "/contact",
+				"title": "Contact",
+				"parts": [
+					{
+						"id": "write",
+						"part": "contact",
+						"heading": "Write to us",
+						"variable": "contact",
+						"intro": "For bookings and everything else."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,158 @@
+{
+	"template": 1,
+	"version": 1,
+	"name": "Writer",
+	"about": "A writer's own site: who they are, short pieces they add over time, a reading to listen to, and a way to write to them.",
+	"for": ["writer", "blogger"],
+	"asks": {
+		"name": {
+			"kind": "text",
+			"most": 80,
+			"say": "Under which name do you write?"
+		},
+		"tagline": {
+			"kind": "text",
+			"most": 120,
+			"optional": true,
+			"say": "One line under the name, if there is one."
+		},
+		"portrait": {
+			"kind": "picture",
+			"optional": true,
+			"say": "A picture of the writer, already among the site's files."
+		},
+		"reading": {
+			"kind": "media",
+			"media": "title",
+			"many": true,
+			"optional": true,
+			"say": "Readings or recordings to listen to, if there are any."
+		},
+		"look": {
+			"kind": "look",
+			"say": "Which look: dark, light on paper, or neon?"
+		}
+	},
+	"looks": {
+		"night": {
+			"base": "night",
+			"accent": "#e4572e"
+		},
+		"paper": {
+			"base": "paper",
+			"accent": "#1f5fbf",
+			"font": "serif"
+		},
+		"neon": {
+			"base": "night",
+			"accent": "#39e991",
+			"font": "mono"
+		}
+	},
+	"sample": {
+		"name": "Ann Lee",
+		"tagline": "Stories from the north",
+		"reading": [
+			{
+				"org": "org_00000000000000000000000000000000",
+				"id": "ttl_11111111111111111111111111111111"
+			}
+		],
+		"look": "paper"
+	},
+	"document": {
+		"site": {
+			"title": {
+				"ask": "name"
+			},
+			"language": "en"
+		},
+		"theme": {
+			"ask": "look"
+		},
+		"variables": {
+			"contact": {
+				"adapter": "form",
+				"fields": {
+					"name": "text:80",
+					"email": "email",
+					"words": "long:2000"
+				}
+			},
+			"pieces": {
+				"adapter": "table",
+				"label": "Pieces",
+				"columns": {
+					"title": "text:120",
+					"words": "long:4000"
+				},
+				"visitors": ["list"],
+				"order": "newest"
+			}
+		},
+		"pages": [
+			{
+				"id": "home",
+				"path": "/",
+				"title": "Home",
+				"parts": [
+					{
+						"id": "top",
+						"part": "hero",
+						"title": {
+							"ask": "name"
+						},
+						"tagline": {
+							"ask": "tagline"
+						},
+						"picture": {
+							"ask": "portrait"
+						}
+					},
+					{
+						"id": "story",
+						"part": "about",
+						"words": {
+							"write": "A short paragraph about the writer: what they write, and for whom."
+						}
+					},
+					{
+						"id": "pieces-head",
+						"part": "heading",
+						"text": "Writing"
+					},
+					{
+						"id": "pieces",
+						"part": "list",
+						"variable": "pieces",
+						"empty": "Nothing here yet.",
+						"dated": true
+					},
+					{
+						"id": "readings",
+						"part": "listen",
+						"heading": "Listen",
+						"titles": {
+							"ask": "reading"
+						},
+						"needs": ["reading"]
+					}
+				]
+			},
+			{
+				"id": "contact",
+				"path": "/contact",
+				"title": "Contact",
+				"parts": [
+					{
+						"id": "write",
+						"part": "contact",
+						"heading": "Write to us",
+						"variable": "contact",
+						"intro": "A line is always welcome."
+					}
+				]
+			}
+		]
+	}
+}

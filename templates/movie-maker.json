@@ -1,0 +1,201 @@
+{
+	"template": 1,
+	"version": 1,
+	"name": "Movie maker",
+	"about": "A movie's own site: the trailer first, what it is about, who made it, where it is shown, and a way to write to its makers.",
+	"for": ["movie-maker"],
+	"asks": {
+		"movie": {
+			"kind": "text",
+			"most": 80,
+			"say": "What is the movie called?"
+		},
+		"tagline": {
+			"kind": "text",
+			"most": 120,
+			"optional": true,
+			"say": "One line under the name, if there is one."
+		},
+		"still": {
+			"kind": "picture",
+			"optional": true,
+			"say": "A still of the movie, already among the site's files."
+		},
+		"trailer": {
+			"kind": "media",
+			"media": "video",
+			"say": "Which video is the trailer?"
+		},
+		"music": {
+			"kind": "media",
+			"media": "title",
+			"many": true,
+			"optional": true,
+			"say": "Music of the movie to listen to, if there is any."
+		},
+		"look": {
+			"kind": "look",
+			"say": "Which look: dark, light on paper, or neon?"
+		}
+	},
+	"looks": {
+		"night": {
+			"base": "night",
+			"accent": "#e4572e"
+		},
+		"paper": {
+			"base": "paper",
+			"accent": "#1f5fbf",
+			"font": "serif"
+		},
+		"neon": {
+			"base": "night",
+			"accent": "#39e991",
+			"font": "mono"
+		}
+	},
+	"sample": {
+		"movie": "The Long Night",
+		"tagline": "A movie about one summer",
+		"trailer": {
+			"org": "org_00000000000000000000000000000000",
+			"id": "ast_33333333333333333333333333333333"
+		},
+		"music": [
+			{
+				"org": "org_00000000000000000000000000000000",
+				"id": "ttl_11111111111111111111111111111111"
+			}
+		],
+		"look": "night"
+	},
+	"document": {
+		"site": {
+			"title": {
+				"ask": "movie"
+			},
+			"language": "en"
+		},
+		"theme": {
+			"ask": "look"
+		},
+		"variables": {
+			"contact": {
+				"adapter": "form",
+				"fields": {
+					"name": "text:80",
+					"email": "email",
+					"words": "long:2000"
+				}
+			},
+			"credits": {
+				"adapter": "table",
+				"label": "Credits",
+				"columns": {
+					"role": "text:60",
+					"name": "text:80"
+				},
+				"visitors": ["list"],
+				"order": "oldest"
+			},
+			"screenings": {
+				"adapter": "table",
+				"label": "Screenings",
+				"columns": {
+					"day": "text:20",
+					"town": "text:60",
+					"place": "text:80?"
+				},
+				"visitors": ["list"],
+				"order": "oldest"
+			}
+		},
+		"pages": [
+			{
+				"id": "home",
+				"path": "/",
+				"title": "Home",
+				"parts": [
+					{
+						"id": "top",
+						"part": "hero",
+						"title": {
+							"ask": "movie"
+						},
+						"tagline": {
+							"ask": "tagline"
+						},
+						"picture": {
+							"ask": "still"
+						}
+					},
+					{
+						"id": "trailer",
+						"part": "watch",
+						"heading": "Trailer",
+						"video": {
+							"ask": "trailer"
+						}
+					},
+					{
+						"id": "story",
+						"part": "about",
+						"heading": "The movie",
+						"words": {
+							"write": "What the movie is about, in a short paragraph, without giving away its end."
+						}
+					},
+					{
+						"id": "soundtrack",
+						"part": "listen",
+						"heading": "Music",
+						"titles": {
+							"ask": "music"
+						},
+						"needs": ["music"]
+					},
+					{
+						"id": "where",
+						"part": "dates",
+						"heading": "Screenings",
+						"variable": "screenings",
+						"empty": "No screenings announced yet."
+					}
+				]
+			},
+			{
+				"id": "people",
+				"path": "/credits",
+				"title": "Credits",
+				"parts": [
+					{
+						"id": "credits-head",
+						"part": "heading",
+						"text": "Credits",
+						"level": 1
+					},
+					{
+						"id": "credits",
+						"part": "list",
+						"variable": "credits",
+						"empty": "The credits follow."
+					}
+				]
+			},
+			{
+				"id": "contact",
+				"path": "/contact",
+				"title": "Contact",
+				"parts": [
+					{
+						"id": "write",
+						"part": "contact",
+						"heading": "Write to us",
+						"variable": "contact",
+						"intro": "For screenings, press and everything else."
+					}
+				]
+			}
+		]
+	}
+}
