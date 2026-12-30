@@ -34,7 +34,7 @@
 					"tagline": "Connect Claude or ChatGPT to Taluvi Sites. It asks what the site is for, writes the pages and shows you a draft. Nothing goes online until you say so.",
 					"picture": {
 						"src": "banner.webp",
-						"alt": "Taluvi Sites, AI website builder. A concert venue on a hillside, drawn as a wireframe on its left and finished on its right, with a crowd in front of a lit stage.",
+						"alt": "Taluvi Sites, AI website builder. A window with six panels: game audio, video, 3D, presence, chat and geo.",
 						"width": 1600,
 						"height": 533
 					}
@@ -49,7 +49,7 @@
 					"id": "platform",
 					"part": "about",
 					"heading": "Build on Qubepods",
-					"words": "Taluvi Sites is made for a web in which a person has an avatar of their own, and a site can be a place to walk into as well as pages to read: a room, a venue, a world. The picture at the top shows one.\n\nIt builds on [Qubepods](https://qubepods.com), our own cloud, and on WebAssembly, so what a site is made of runs the same in every browser:\n\n- **Plux**, our audio engine: sound that is made as it plays, and heard from where things are.\n- **Our video player**, for video on demand and live channels.\n- **Taluvi Media**: music, radio, video and 3D straight from a catalog.\n- **Quine**, our game engine, which draws the places.\n- **cmotion**: animation and moving titles, written as code.\n- **Plinken**, the editor all of it is made in."
+					"words": "Taluvi Sites is made for a web in which a person has an avatar of their own, and a site can be a place to walk into as well as pages to read: a room, a venue, a world.\n\nIt builds on [Qubepods](https://qubepods.com), our own cloud, and on WebAssembly, so what a site is made of runs the same in every browser:\n\n- **Game audio.** Plux, our audio engine: sound that is made as it plays, and heard from where things are.\n- **Video.** Our own player, for video on demand and live channels.\n- **3D.** Quine, our game engine, draws the places and what stands in them.\n- **Presence.** Who is here now.\n- **Chat.** Visitors talk to each other, on a page or in a place.\n- **Geo.** A map, and where things and people are on it.\n- **Members.** Sign-in and simple user management for a site's own people.\n\nMusic, radio, video and 3D come straight from a catalog at Taluvi Media. Animation and moving titles are written with cmotion, and all of it is made in Plinken, our editor."
 				},
 				{
 					"id": "versions",

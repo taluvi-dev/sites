@@ -75,8 +75,10 @@ whose messages reach us by email.
   the site, or in the manager. That makes a draft with an address of its
   own; putting it online is a separate step.
 - It sells what Taluvi Sites is built for (Mat, 2026-12-30): a web of
-  personal avatars and places to walk into, on Qubepods and WebAssembly,
-  with Plux, our video player, Taluvi Media, Quine, cmotion and Plinken.
+  personal avatars and places to walk into, on Qubepods and WebAssembly.
+  Its capabilities are the banner's six (game audio, video, 3D, presence,
+  chat, geo) and members, made with Plux, our video player, Quine, Taluvi
+  Media, cmotion and Plinken.
   That stands under "Build on Qubepods". Who can use Taluvi Sites today,
   and what is not there yet, stands under "Open today" and is changed
   when something opens or closes.
