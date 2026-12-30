@@ -78,7 +78,7 @@
 					"id": "open",
 					"part": "about",
 					"heading": "Open today",
-					"words": "Taluvi Sites is open by invitation: to organisations we have set up, and to the people they invite. If you were invited, [open the manager](https://sites.taluvi.com) and sign in with the address the invitation went to.\n\nNot there yet: signing up by yourself, a domain of your own for one site, and bringing over a site from another service."
+					"words": "Taluvi Sites is open by invitation: to organisations we have set up, and to the people they invite. If you were invited, [open the manager](https://sites.taluvi.com/manage) and sign in with the address the invitation went to.\n\nNot there yet: signing up by yourself, a domain of your own for one site, and bringing over a site from another service."
 				},
 				{
 					"id": "write",
@@ -135,7 +135,7 @@
 					"id": "keys",
 					"part": "about",
 					"heading": "Keys",
-					"words": "Whoever runs a site makes a key in [the manager](https://sites.taluvi.com), on the site, under Developer. A key names one site and is shown once. Whoever made it chose whether it may put versions online or only hand in drafts, and can take it back at any time.\n\nKeep the key out of your repository: an environment variable on your machine, a secret in your pipeline."
+					"words": "Whoever runs a site makes a key in [the manager](https://sites.taluvi.com/manage), on the site, under Developer. A key names one site and is shown once. Whoever made it chose whether it may put versions online or only hand in drafts, and can take it back at any time.\n\nKeep the key out of your repository: an environment variable on your machine, a secret in your pipeline."
 				},
 				{
 					"id": "assistants",
