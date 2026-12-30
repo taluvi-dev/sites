@@ -3,7 +3,7 @@
 The public part of Taluvi Sites, a website builder: a site is made with
 an AI assistant, from a template or from finished pages, and Taluvi Sites
 keeps its versions and serves it. This repository holds the **templates**
-a site can be begun from, and the product's own page.
+a site can be begun from.
 
 Taluvi Sites is a builder for any kind of site. It is not for one trade:
 the first templates happen to be for a musician, a writer and a movie.
@@ -62,40 +62,6 @@ The service does not follow this repository by itself. It names one
 commit here and the hash of every file it takes from it, and is given a
 changed template when that pin is moved, after the change was looked at.
 Raise `version` in a template when you change it.
-
-## The product's own page
-
-`site/taluvi-site.json` is the page that says what Taluvi Sites is. It is
-a site of Taluvi Sites itself, made the way a customer's is: a document of
-pages and parts with a theme, from which the service writes the pages. Two
-pages, the product's and one for developers and assistants, and a form
-whose messages reach us by email.
-
-- It is handed in like any site's document: by an assistant connected to
-  the site, or in the manager. That makes a draft with an address of its
-  own; putting it online is a separate step.
-- It sells what Taluvi Sites is built for (Mat, 2026-12-30): a web of
-  personal avatars and places to walk into, on Qubepods and WebAssembly.
-  Its capabilities are the banner's six (game audio, video, 3D, presence,
-  chat, geo) and members, made with Plux, our video player, Quine, Taluvi
-  Media, cmotion and Plinken.
-  That stands under "Build on Qubepods". Under it, "Try what it is built
-  on" shows live examples: a video from Taluvi Media, the Plux sounds, and
-  the chess game and the robot arm at qubepods.com. Who can use Taluvi Sites today,
-  and what is not there yet, stands under "Open today" and is changed
-  when something opens or closes.
-- Its two blocks of free markup (the row of versions, the command) bring
-  their own few lines of style and use the theme's colours, so the page
-  follows a change of theme like any other.
-- It speaks of sites and of whoever a site is for, not of one kind of
-  customer.
-- No customer's name, id or address goes into it.
-- `site/banner.webp` is the picture at its top, a file of the site like
-  any other, handed in beside the document. `art/banner.png` is the
-  picture as it was made, at full size, and is no part of the site.
-
-It is to answer at <https://sites.taluvi.com>, in front of the manager.
-That is not set up yet.
 
 ## Licence
 
