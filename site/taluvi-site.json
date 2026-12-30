@@ -46,6 +46,12 @@
 					"href": "#write"
 				},
 				{
+					"id": "platform",
+					"part": "about",
+					"heading": "Build on Qubepods",
+					"words": "Taluvi Sites is made for a web in which a person has an avatar of their own, and a site can be a place to walk into as well as pages to read: a room, a venue, a world. The picture at the top shows one.\n\nIt builds on [Qubepods](https://qubepods.com), our own cloud, and on WebAssembly, so what a site is made of runs the same in every browser:\n\n- **Plux**, our audio engine: sound that is made as it plays, and heard from where things are.\n- **Our video player**, for video on demand and live channels.\n- **Taluvi Media**: music, radio, video and 3D straight from a catalog.\n- **Quine**, our game engine, which draws the places.\n- **cmotion**: animation and moving titles, written as code.\n- **Plinken**, the editor all of it is made in."
+				},
+				{
 					"id": "versions",
 					"part": "html",
 					"html": "<style>\n.ts-versions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }\n.ts-versions li { display: flex; flex-direction: column; justify-content: space-between; min-height: 6.5rem; padding: 0.75rem 0.75rem 0.625rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--raised); }\n.ts-versions b { font-size: 1.75rem; line-height: 1; }\n.ts-versions span { font-size: 0.875rem; color: var(--quiet); }\n.ts-versions .ts-online { background: var(--accent); border-color: var(--accent); color: var(--ground); }\n.ts-versions .ts-online span { color: inherit; }\n.ts-versions .ts-draft { background: none; border-style: dashed; border-color: var(--ink); }\n</style>\n<h2>Nothing goes online by accident</h2>\n<ol class=\"ts-versions\" aria-label=\"The versions of a site\">\n<li><b>1</b><span>kept</span></li>\n<li><b>2</b><span>kept</span></li>\n<li class=\"ts-online\"><b>3</b><span>online</span></li>\n<li class=\"ts-draft\"><b>4</b><span>draft</span></li>\n</ol>\n<p>Every change to a site is a new version, and a new version is a draft first. A draft has an address of its own that nobody can guess, to look at and to show to someone. Putting it online is a separate step. Every earlier version is kept, and going back to one is the same step.</p>"
@@ -67,12 +73,6 @@
 					"part": "about",
 					"heading": "Who looks after it",
 					"words": "A site belongs to an organisation. Its people invite the person the site is for, and that person can invite someone to help. Either can be taken off again at once.\n\nThe person a site is for puts it online themselves. Nobody has to approve a version first.\n\nEvery site has a name under taluvi.me, and under the organisation's own domain where that is set up with us."
-				},
-				{
-					"id": "going",
-					"part": "about",
-					"heading": "Where this is going",
-					"words": "We build Taluvi Sites for a web in which a person has an avatar of their own, and a site can be a place to walk into as well as pages to read: a room, a venue, a world, with sound that comes from where things are. The picture at the top shows one.\n\nToday a site is pages. Places, avatars and sites that run code of their own come later, on [Qubepods](https://qubepods.com), our own cloud."
 				},
 				{
 					"id": "open",

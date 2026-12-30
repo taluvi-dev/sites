@@ -74,11 +74,12 @@ whose messages reach us by email.
 - It is handed in like any site's document: by an assistant connected to
   the site, or in the manager. That makes a draft with an address of its
   own; putting it online is a separate step.
-- It says only what a person can use today. What is not there yet is
-  named as not there yet, and where Taluvi Sites is going (a web of
-  personal avatars and places to walk into, on Qubepods) stands under a
-  heading of its own, apart from what is open. When something opens or
-  closes, the page is changed with it.
+- It sells what Taluvi Sites is built for (Mat, 2026-12-30): a web of
+  personal avatars and places to walk into, on Qubepods and WebAssembly,
+  with Plux, our video player, Taluvi Media, Quine, cmotion and Plinken.
+  That stands under "Build on Qubepods". Who can use Taluvi Sites today,
+  and what is not there yet, stands under "Open today" and is changed
+  when something opens or closes.
 - Its two blocks of free markup (the row of versions, the command) bring
   their own few lines of style and use the theme's colours, so the page
   follows a change of theme like any other.
